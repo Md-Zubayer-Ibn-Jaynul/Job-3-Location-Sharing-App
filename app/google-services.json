@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "510212945954",
+    "project_id": "location-sharing-app-3",
+    "storage_bucket": "location-sharing-app-3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:510212945954:android:0a1f9a8250b21f49a1f27b",
+        "android_client_info": {
+          "package_name": "com.zubayer.locationsharingapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBTWpVDbQIGZdoCl3GHqu7VcfPTY622tOI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
